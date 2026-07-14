@@ -111,3 +111,6 @@ This is a beta release (v1.0.0-beta1). Known limitations:
 ## License
 
 Open Source - Death Legion Team
+
+<!-- Badge earned via contribution -->
+![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)
